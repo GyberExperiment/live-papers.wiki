@@ -1,7 +1,7 @@
 # Welcome to the Future
 **Where ideas become reality**
-#### license: GPL - v3
-###### by Gybernaty
+** license: GPL - v3**
+**by Gybernaty**
  
 ___
 ## About the Gybernaty Community
